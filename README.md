@@ -7,11 +7,8 @@ A dynamic, editorial 3D architectural visualization portfolio website inspired b
 - `css/styles.css` — Responsive gallery styling, grayscale-to-color accordion hover, reveal masks, and modal/lightbox styles
 - `js/portfolio-data.js` — Structured catalog of all 31 Behance projects, image URLs, and Adobe CCV walkthrough video embeds
 - `js/app.js` — Dynamic filtering by typology and 3D engine, live search, Grid/Index toggle, workflow preview swap, video/plate modal, and keyboard-navigable lightbox
-- `.nojekyll` & `.github/workflows/pages.yml` — Zero-build GitHub Pages deployment setup
+- `.nojekyll` — Zero-build GitHub Pages deployment setup
 
 ## Publish on GitHub Pages
-1. Create a new public repository on GitHub (e.g., `rajnishrabha.github.io` or `archviz-portfolio`).
-2. Upload all files and folders (`index.html`, `css/`, `js/`, `.nojekyll`, `.github/`, `README.md`) to the `main` branch (or push via Git).
-3. In your GitHub repository, open **Settings → Pages**:
-   - Under **Build and deployment → Source**, choose **GitHub Actions** (uses `.github/workflows/pages.yml`) or **Deploy from a branch** (`main` / `(root)`).
-4. Once deployment finishes, your live portfolio URL will appear at the top of **Settings → Pages**.
+This repository is configured as `RajnishRabha.github.io` and deploys automatically from the `main` branch (`/ (root)`).
+Live URL: `https://rajnishrabha.github.io/`
