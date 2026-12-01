@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajnish Rabha — 3D Architectural Visualization Portfolio</title>
+  <meta
+    name="description"
+    content="3D architectural visualization portfolio of Rajnish Rabha (Vikram Design Studio, Guwahati). Photorealistic exterior renders, interior lighting studies, and 3D walkthrough films."
+  />
+  <meta property="og:title" content="Rajnish Rabha — 3D Architectural Visualization" />
+  <meta
+    property="og:description"
+    content="Transforming unbuilt architectural concepts into photorealistic 3D visuals and walkthrough films."
+  />
+  <meta property="og:type" content="website" />
+  <meta
+    property="og:image"
+    content="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/89950f258026399.6aeafcf7d1023.png"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       1. Minimal Floating Navbar (Zenit Studio Reference)
+       ====================================================================== -->
+  <header class="navbar" id="nav-bar">
+    <a href="#hero-section" class="brand-mark" aria-label="Rajnish Rabha Home">
+      <svg class="brand-mark__wave" viewBox="0 0 64 32" fill="none" aria-hidden="true">
+        <path
+          d="M2 24C14 8 28 8 36 16C44 24 52 14 62 6"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        />
+        <path
+          d="M6 28C18 14 30 14 38 22C46 28 54 20 62 14"
+          stroke="currentColor"
+          stroke-width="1.25"
+          stroke-opacity="0.65"
+          stroke-linecap="round"
+        />
+      </svg>
+      <span class="brand-mark__meta">
+        <span class="brand-mark__name">RAJNISH RABHA</span>
+        <span class="brand-mark__sub">3D Architectural Visualizer</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#featured-strip">Selected</a>
+      <a href="#about-section">Practice</a>
+      <a href="#films-section">Walkthroughs</a>
+      <a href="#archive-section">Archive (31)</a>
+      <a href="#expert-section">Workflow</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#contact-section" class="nav-contact-pill"><span>Contact</span></a>
+      <button
+        type="button"
+        class="mobile-toggle"
+        id="mobileToggle"
+        aria-label="Open Menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <nav class="mobile-drawer__nav">
+      <a href="#featured-strip">Selected Works</a>
+      <a href="#about-section">3D Practice</a>
+      <a href="#films-section">Walkthrough Films (5)</a>
+      <a href="#archive-section">Full Archive (31)</a>
+      <a href="#expert-section">Visualization Workflow</a>
+      <a href="#contact-section">Contact</a>
+    </nav>
+    <div>
+      <div class="eyebrow">Guwahati, India · Vikram Design Studio</div>
+      <div style="margin-top: 6px; font-weight: 600;">rajnishrabha7@gmail.com</div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         2. Full-Bleed Architectural Hero (#hero-section)
+         ==================================================================== -->
+    <section class="hero-section" id="hero-section">
+      <div class="hero-media">
+        <img
+          class="hero-slide is-active"
+          src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/14423a193769749.65f15a2d038fb.jpg"
+          alt="Villa Exterior 3D Architectural Visualization in Itanagar"
+          referrerpolicy="no-referrer"
+        />
+        <img
+          class="hero-slide"
+          src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/89950f258026399.6aeafcf7d1023.png"
+          alt="Iris Homestay 3D Architectural Render"
+          referrerpolicy="no-referrer"
+        />
+        <img
+          class="hero-slide"
+          src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/45d4cd233537293.68b14fdb8ca7e.png"
+          alt="Bhupen Hazarika Museum 3D Visualization"
+          referrerpolicy="no-referrer"
+        />
+      </div>
+      <div class="hero-scrim"></div>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <div class="hero-meta-line">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Available for Freelance · Vikram Design Studio · Guwahati, India</span>
+          </div>
+          <h1 class="display-h1">Visualizing Spaces,<br />Crafting Atmosphere.</h1>
+          <div class="hero-cta-row">
+            <a href="#archive-section" class="zenit-pill">
+              <span>Explore 31 Projects</span>
+              <span class="zenit-pill__circle" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact-section" class="hero-secondary-link">Commission a 3D Render</a>
+          </div>
+        </div>
+
+        <div class="hero-switcher">
+          <div class="hero-switcher__caption" id="heroSlideCaption">
+            VILLA EXTERIOR · ITANAGAR
+          </div>
+          <div class="hero-switcher__dots" role="group" aria-label="Featured hero renders">
+            <button
+              type="button"
+              class="hero-switcher__btn is-active"
+              data-caption="VILLA EXTERIOR · ITANAGAR"
+            >
+              01
+            </button>
+            <button
+              type="button"
+              class="hero-switcher__btn"
+              data-caption="IRIS HOMESTAY · EXTERIOR"
+            >
+              02
+            </button>
+            <button
+              type="button"
+              class="hero-switcher__btn"
+              data-caption="BHUPEN HAZARIKA MUSEUM"
+            >
+              03
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. Editorial Statement & Organic Contour Wave (.about-section)
+         ==================================================================== -->
+    <section class="about-section" id="about-section">
+      <div class="about-sticky">
+        <div class="container about-grid">
+          <div class="about-beat-left">
+            <span class="eyebrow">01 · Architectural Storytelling</span>
+            <p class="about-lead" style="margin-top: 14px;">
+              We craft narratives through light, shadow, and material realism—evoking architectural emotion before a single stone is laid.
+            </p>
+          </div>
+
+          <div class="about-beat-right">
+            <h2 class="about-bold-statement">
+              With technical precision and artistic intuition, every unbuilt concept becomes an immersive 3D spatial experience.
+            </h2>
+
+            <div class="artist-strip">
+              <img
+                class="artist-strip__avatar"
+                src="https://pps.services.adobe.com/api/profile/CD273DD55A7376CC0A495C3D@AdobeID/image/af415bf3-9ec0-4484-acf4-a726ca764cd0/276"
+                alt="Rajnish Rabha portrait"
+                referrerpolicy="no-referrer"
+              />
+              <div class="artist-strip__info">
+                <div class="artist-strip__name">Rajnish Rabha — 3D Visualizer</div>
+                <div class="artist-strip__meta">
+                  Vikram Design Studio · Guwahati, India · On Behance since 2018
+                </div>
+              </div>
+              <button
+                type="button"
+                class="bio-toggle-btn"
+                id="bioToggleBtn"
+                aria-expanded="false"
+                aria-controls="bioDrawer"
+              >
+                Read Artist Statement
+              </button>
+            </div>
+
+            <div class="bio-drawer" id="bioDrawer" hidden>
+              <p id="bioText" style="margin: 0;"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Organic Contour Wireframe Wave SVG -->
+        <svg
+          class="contour-wave"
+          viewBox="0 0 1440 220"
+          preserveAspectRatio="none"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M0 150C260 60 520 210 780 120C1040 30 1240 160 1440 90" stroke="#121212" stroke-width="1" />
+          <path d="M0 168C280 78 540 220 800 132C1060 44 1260 172 1440 108" stroke="#121212" stroke-width="0.9" stroke-opacity="0.7" />
+          <path d="M0 186C300 96 560 230 820 146C1080 62 1280 184 1440 128" stroke="#121212" stroke-width="0.8" stroke-opacity="0.5" />
+          <path d="M0 204C320 116 580 238 840 162C1100 82 1300 196 1440 148" stroke="#121212" stroke-width="0.7" stroke-opacity="0.35" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. Minimalist Interior Showcase with White Geometric Reveal Masks
+         ==================================================================== -->
+    <section class="reveal-showcase" aria-label="Minimalist Interior Visualization">
+      <img
+        class="reveal-showcase__bg"
+        src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/6b5b8e257080821.6acf15a8610bf.png"
+        alt="Contemporary Luxury Living Room 3D Interior Render"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+      />
+      <div class="reveal-showcase__scrim"></div>
+      <div class="reveal-mask reveal-mask--tr" aria-hidden="true"></div>
+      <div class="reveal-mask reveal-mask--bc" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="reveal-showcase__inner">
+          <span class="eyebrow eyebrow--light">Interior Visualization · D5 Render &amp; Lightroom</span>
+          <h2 class="display-h2" style="margin-top: 12px;">
+            Photorealistic interiors shaped by light &amp; materiality
+          </h2>
+          <p class="reveal-showcase__sub">
+            Sculptural ceilings, linear LED illumination, warm timber, and marble surfaces rendered with tactile depth for residential and hospitality interiors.
+          </p>
+          <button type="button" class="zenit-pill" data-open-project="257080821">
+            <span>View Interior Case Study</span>
+            <span class="zenit-pill__circle" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. Harmony & Spatial Precision Showcase
+         ==================================================================== -->
+    <section class="harmony-section" aria-label="Exterior and Landscape Integration">
+      <img
+        class="harmony-section__bg"
+        src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/9bbad1256236205.6ab663a6b0d73.png"
+        alt="Assam Chah Janagusthiya Samannay Khetra 3D Visualization"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+      />
+      <div class="harmony-section__scrim"></div>
+      <div class="harmony-section__content">
+        <div class="harmony-section__box">
+          <span class="eyebrow eyebrow--light">Cultural &amp; Climate-Responsive Massing</span>
+          <h2 class="display-h2">
+            Harmony and spatial precision in every render
+          </h2>
+          <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: flex-end;">
+            <button type="button" class="zenit-pill" data-open-project="256236205">
+              <span>Inspect 12 Plates</span>
+              <span class="zenit-pill__circle" aria-hidden="true">→</span>
+            </button>
+            <a href="#contact-section" class="zenit-pill">
+              <span>Start a Project</span>
+              <span class="zenit-pill__circle" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. 4-Column Accordion Project Strip (.project-accordion — Zenit Signature)
+         ==================================================================== -->
+    <section id="featured-strip" aria-label="Featured Architectural Visualizations">
+      <div class="featured-strip-header">
+        <div class="container featured-strip-header__row">
+          <div>
+            <span class="eyebrow">02 · Signature Commissions</span>
+            <h2 class="display-h2" style="margin-top: 8px;">Selected Visualizations</h2>
+          </div>
+          <p style="margin: 0; max-width: 400px; color: var(--ink-muted); font-size: 14px;">
+            Hover any architectural slice to reveal full color and proportion, or click to inspect high-resolution plates and 3D walkthroughs.
+          </p>
+        </div>
+      </div>
+
+      <div class="project-accordion" id="projectAccordion"></div>
+    </section>
+
+    <!-- ====================================================================
+         7. Second Interstitial Editorial Statement
+         ==================================================================== -->
+    <section class="interstitial-statement">
+      <svg
+        class="contour-wave contour-wave--top"
+        viewBox="0 0 1440 220"
+        preserveAspectRatio="none"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path d="M0 150C260 60 520 210 780 120C1040 30 1240 160 1440 90" stroke="#121212" stroke-width="1" />
+        <path d="M0 180C280 90 540 225 800 138C1060 50 1260 175 1440 112" stroke="#121212" stroke-width="0.8" stroke-opacity="0.55" />
+      </svg>
+
+      <div class="interstitial-statement__text">
+        <span class="eyebrow">3D Architecture Visualization · Still &amp; Motion</span>
+        <h2 class="display-h2" style="margin-top: 14px;">
+          Architecture visualized in true scale, atmosphere, and light
+        </h2>
+      </div>
+
+      <svg
+        class="contour-wave"
+        viewBox="0 0 1440 220"
+        preserveAspectRatio="none"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path d="M0 150C260 60 520 210 780 120C1040 30 1240 160 1440 90" stroke="#121212" stroke-width="1" />
+        <path d="M0 180C280 90 540 225 800 138C1060 50 1260 175 1440 112" stroke="#121212" stroke-width="0.8" stroke-opacity="0.55" />
+      </svg>
+    </section>
+
+    <!-- ====================================================================
+         8. Civic & Spatial Scale Showcase + 5 Walkthrough Films
+         ==================================================================== -->
+    <section class="reveal-showcase" aria-label="Civic and Institutional 3D Visualization">
+      <img
+        class="reveal-showcase__bg"
+        src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/d77ab4258020749.6aead915f102e.png"
+        alt="Maibang Auditorium 3D Architectural Visualization"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+      />
+      <div class="reveal-showcase__scrim"></div>
+      <div class="reveal-mask reveal-mask--tl" aria-hidden="true"></div>
+      <div class="reveal-mask reveal-mask--mr" aria-hidden="true"></div>
+      <div class="reveal-mask reveal-mask--bl" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="reveal-showcase__inner">
+          <span class="eyebrow eyebrow--light">Public Landmarks · Daylight &amp; Motion</span>
+          <h2 class="display-h2" style="margin-top: 12px;">
+            Cinematic 3D walkthroughs &amp; spatial narratives
+          </h2>
+          <p class="reveal-showcase__sub">
+            From regional auditoriums and museums to hospitality venues and industrial campuses, motion walkthroughs communicate circulation, scale, and context.
+          </p>
+          <a href="#films-section" class="zenit-pill">
+            <span>Watch 5 Walkthrough Films</span>
+            <span class="zenit-pill__circle" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="films-section" id="films-section">
+      <div class="container">
+        <div class="films-header">
+          <div>
+            <span class="eyebrow">03 · Motion &amp; Flythrough Reels</span>
+            <h2 class="display-h2" style="margin-top: 8px;">3D Walkthrough Films</h2>
+          </div>
+          <p style="margin: 0; max-width: 440px; color: var(--ink-muted); font-size: 14px;">
+            All five Behance projects featuring embedded architectural walkthrough animations. Click any film to play it inside its full case study.
+          </p>
+        </div>
+
+        <div class="films-grid" id="filmsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. Complete 31-Project Dynamic Archive (#archive-section)
+         ==================================================================== -->
+    <section class="archive-section" id="archive-section">
+      <div class="container">
+        <div class="archive-top">
+          <div>
+            <span class="eyebrow">04 · Complete Behance Index</span>
+            <h2 class="display-h2" style="margin-top: 8px;">All 31 Visualizations</h2>
+          </div>
+          <p style="margin: 0; max-width: 460px; color: var(--ink-muted); font-size: 14px;">
+            Filter across residential villas, civic auditoriums, cultural museums, interiors, hospitality spaces, and institutional developments.
+          </p>
+        </div>
+
+        <div class="archive-controls">
+          <div class="archive-tabs-row">
+            <div class="filter-tabs" id="categoryTabs" role="tablist" aria-label="Filter projects by typology"></div>
+          </div>
+
+          <div class="archive-tools-row">
+            <div class="tool-pills" id="toolPills" role="group" aria-label="Filter projects by 3D software"></div>
+
+            <div class="archive-search-wrap">
+              <input
+                type="search"
+                id="archiveSearch"
+                class="search-input"
+                placeholder="Search title, city, or tool..."
+                aria-label="Search architectural projects"
+              />
+              <div class="view-switch" role="group" aria-label="View layout">
+                <button type="button" class="view-switch__btn is-active" data-view="grid">Grid</button>
+                <button type="button" class="view-switch__btn" data-view="list">Index</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="archive-count-bar">
+          <span id="archiveCountText">Showing 31 of 31 visualizations</span>
+          <span class="eyebrow">Click any project to inspect high-res plates &amp; films</span>
+        </div>
+
+        <div class="archive-grid" id="archiveGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. Interactive Process & Capabilities (.expert-section — Zenit 01–05)
+         ==================================================================== -->
+    <section class="expert-section" id="expert-section">
+      <svg class="expert-wave-left" viewBox="0 0 240 900" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M40 0C160 160 20 340 150 520C240 660 60 790 130 900" stroke="#121212" stroke-width="1" />
+        <path d="M20 0C140 180 0 360 130 540C220 680 40 810 110 900" stroke="#121212" stroke-width="0.8" stroke-opacity="0.6" />
+        <path d="M0 0C120 200 -20 380 110 560C200 700 20 830 90 900" stroke="#121212" stroke-width="0.7" stroke-opacity="0.35" />
+      </svg>
+
+      <div class="container expert-grid">
+        <div class="expert-left">
+          <div class="expert-stage-box">
+            <div class="expert-heading-wrap" id="expertHeadingWrap">
+              <span class="eyebrow">05 · Visualization Pipeline</span>
+              <h2 class="display-h2" style="margin-top: 10px;">Workflow</h2>
+              <p style="margin: 16px 0 0; color: var(--ink-muted); max-width: 340px;">
+                Hover any stage on the right to preview how CAD drawings evolve into photorealistic 3D architectural visuals.
+              </p>
+
+              <div class="service-box">
+                <span class="eyebrow">Behance Freelance Service</span>
+                <div class="service-box__price">From US$150</div>
+                <div style="font-size: 13px; color: var(--ink-muted);">
+                  Great quality renders with a short walkthrough video · Turnaround under a week · 2 concepts, 2 revisions.
+                </div>
+                <a
+                  href="https://www.behance.net/rajnishrabha/services/269115/3d-visualization"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="zenit-link-underline"
+                  style="display: inline-block; margin-top: 12px; font-size: 13px;"
+                >
+                  View Service on Behance →
+                </a>
+              </div>
+            </div>
+
+            <div class="expert-preview-card" id="expertPreviewCard" aria-hidden="true">
+              <img class="expert-preview-card__img" id="expertPreviewImg" src="" alt="" referrerpolicy="no-referrer" />
+              <div class="expert-preview-card__caption" id="expertPreviewCaption"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expert-list" id="expertList"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. Contact & Architectural Footer (#contact-section)
+         ==================================================================== -->
+    <footer class="contact-section" id="contact-section">
+      <img
+        class="contact-section__bg"
+        src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/4b5f0c193768873.65f1571ae2d07.jpg"
+        alt=""
+        loading="lazy"
+        referrerpolicy="no-referrer"
+      />
+      <div class="contact-section__scrim"></div>
+
+      <div class="container contact-inner">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">06 · Commissions &amp; Collaborations</span>
+            <h2 class="display-h2" style="margin-top: 10px;">
+              Envision your future<br />architecture in 3D
+            </h2>
+            <p class="contact-sub">
+              Reach out to collaborate on photorealistic exterior renders, interior lighting studies, and 3D walkthrough animations.
+            </p>
+            <a href="mailto:rajnishrabha7@gmail.com" class="contact-email">
+              rajnishrabha7@gmail.com
+            </a>
+
+            <div class="contact-action-links">
+              <button type="button" class="zenit-link-underline" data-open-brief>
+                Send a Project Brief
+              </button>
+              <a
+                href="https://www.behance.net/rajnishrabha"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="zenit-link-underline"
+              >
+                Explore Behance Portfolio
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="eyebrow">Connect</div>
+            <div class="social-row">
+              <a
+                href="https://www.behance.net/rajnishrabha"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Behance"
+                title="Behance"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/>
+                </svg>
+              </a>
+              <a
+                href="http://instagram.com/rajnish________"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/profile-thirdparty-redirect/AgHvcrMVpF7HEgAAAaE46JOK3E_FLXcjf6kw5dUKPMR7plo0yNo2bsXlSGiiLTu1Iz-RYsRgL3YasKUJg3rNNxGyXhCAioq70O5OlnbY_bsok2n0J4K7pHK0-XcZm4s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+            </div>
+            <div style="font-size: 13px; color: rgba(18, 18, 18, 0.72);">
+              31 Projects · 5 Walkthrough Films · Guwahati, India
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Rajnish Rabha · 3D Architectural Visualization</span>
+          <span>Vikram Design Studio · Guwahati, India</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ======================================================================
+       Case Study Modal (Images + Embedded 3D Walkthrough Videos)
+       ====================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow" id="modalEyebrow"></div>
+          <h2 class="display-h3" id="modalTitle" style="margin-top: 4px;"></h2>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <a
+            id="modalBehanceLink"
+            href="https://www.behance.net/rajnishrabha"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bio-toggle-btn"
+          >
+            View on Behance ↗
+          </a>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-grid">
+          <div>
+            <span class="eyebrow">Architectural Narrative</span>
+            <p class="modal-description" id="modalDescription"></p>
+          </div>
+          <div class="modal-specs" id="modalSpecs"></div>
+        </div>
+
+        <div class="modal-video-wrap" id="modalVideoWrap" hidden></div>
+
+        <div>
+          <div class="eyebrow" style="margin-bottom: 14px;">High-Resolution Render Plates</div>
+          <div class="modal-gallery" id="modalGallery"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Fullscreen Plate Lightbox
+       ====================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Plate zoom view" hidden>
+    <div class="lightbox__top">
+      <span id="lightboxTitle"></span>
+      <button type="button" class="modal-close" id="lightboxClose" style="border-color: rgba(255,255,255,0.35); color: #fff;" aria-label="Close lightbox">
+        ✕
+      </button>
+    </div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous plate">
+        ‹
+      </button>
+      <img id="lightboxImg" src="" alt="" referrerpolicy="no-referrer" />
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next plate">
+        ›
+      </button>
+    </div>
+    <div class="lightbox__bottom">
+      <span id="lightboxCounter"></span>
+      <span>Use ← → keys or Esc to close</span>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Project Brief Modal
+       ====================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="briefModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="briefTitle"
+    hidden
+  >
+    <div class="modal-panel" style="max-width: 640px;">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">3D Visualization Commission</span>
+          <h2 class="display-h3" id="briefTitle" style="margin-top: 4px;">Send a Project Brief</h2>
+        </div>
+        <button type="button" class="modal-close" id="briefCloseBtn" aria-label="Close brief form">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <p style="margin: 0; color: var(--ink-muted); font-size: 14px;">
+          Share your architectural typology and required deliverables to compose an inquiry directly to <strong>rajnishrabha7@gmail.com</strong>.
+        </p>
+
+        <form class="brief-form" id="briefForm">
+          <div class="brief-field">
+            <label for="briefName">Your Name / Architecture Studio</label>
+            <input id="briefName" type="text" required placeholder="e.g., Studio North / Client Name" />
+          </div>
+          <div class="brief-field">
+            <label for="briefTypology">Project Typology</label>
+            <select id="briefTypology">
+              <option>Residential Villa / Homestay</option>
+              <option>Luxury Interior Visualization</option>
+              <option>Cultural / Auditorium / Civic</option>
+              <option>Hospitality / Cafe / Hotel</option>
+              <option>Commercial / Institutional</option>
+              <option>Sports / Industrial Campus</option>
+            </select>
+          </div>
+          <div class="brief-field">
+            <label for="briefScope">Deliverables Needed</label>
+            <select id="briefScope">
+              <option>Photorealistic Still Renders + Short Walkthrough Video (From US$150)</option>
+              <option>Exterior Visualization Package</option>
+              <option>Interior Lighting &amp; Materiality Package</option>
+              <option>Full 3D Walkthrough Animation Film</option>
+            </select>
+          </div>
+          <div class="brief-field">
+            <label for="briefNotes">CAD / SketchUp Status &amp; Timeline</label>
+            <textarea id="briefNotes" rows="4" required placeholder="Briefly describe drawings available (DWG, SketchUp, 3ds Max), site location, and target delivery date..."></textarea>
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+            <button type="submit" class="zenit-pill zenit-pill--dark">
+              <span>Compose Email Brief</span>
+              <span class="zenit-pill__circle" aria-hidden="true">→</span>
+            </button>
+            <span id="briefStatus" style="font-size: 12.5px; color: var(--ink-muted);"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/portfolio-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
